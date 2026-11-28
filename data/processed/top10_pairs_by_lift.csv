@@ -1,0 +1,11 @@
+pair_key,item_a_key,item_b_key,item_a_name,item_b_name,item_a_category,item_b_category,item_a_baskets,item_b_baskets,pair_basket_count,total_baskets,support_a,support_b,pair_support,confidence_a_to_b,confidence_b_to_a,lift,jaccard,meets_min_pair_count_30,has_rare_item_lt10
+106,39,130,curd,sausage,Dairy & Eggs,Meat & Deli,504,903,44,14963,0.033683,0.060349,0.002941,0.087302,0.048726,1.446615,0.032282,1,0
+150,13,19,brown bread,canned beer,Bakery,Beverages,563,702,36,14963,0.037626,0.046916,0.002406,0.063943,0.051282,1.362937,0.029292,1,0
+187,62,130,frozen vegetables,sausage,Pantry & Frozen,Meat & Deli,419,903,31,14963,0.028002,0.060349,0.002072,0.073986,0.03433,1.225966,0.024012,1,0
+87,10,130,bottled beer,sausage,Beverages,Meat & Deli,678,903,50,14963,0.045312,0.060349,0.003342,0.073746,0.055371,1.222,0.032658,1,0
+36,55,102,frankfurter,other vegetables,Meat & Deli,Produce,565,1827,77,14963,0.03776,0.122101,0.005146,0.136283,0.042146,1.11615,0.033261,1,0
+25,130,166,sausage,yogurt,Meat & Deli,Dairy & Eggs,903,1285,86,14963,0.060349,0.085879,0.005748,0.095238,0.066926,1.108986,0.040913,1,0
+170,62,123,frozen vegetables,root vegetables,Pantry & Frozen,Produce,419,1041,32,14963,0.028002,0.069572,0.002139,0.076372,0.03074,1.097751,0.022409,1,0
+122,27,122,chocolate,rolls/buns,Snacks & Sweets,Bakery,353,1646,42,14963,0.023592,0.110005,0.002807,0.11898,0.025516,1.081592,0.021461,1,0
+171,60,102,frozen meals,other vegetables,Pantry & Frozen,Produce,251,1827,32,14963,0.016775,0.122101,0.002139,0.12749,0.017515,1.044134,0.01564,1,0
+172,90,102,meat,other vegetables,Meat & Deli,Produce,252,1827,32,14963,0.016842,0.122101,0.002139,0.126984,0.017515,1.039991,0.015633,1,0

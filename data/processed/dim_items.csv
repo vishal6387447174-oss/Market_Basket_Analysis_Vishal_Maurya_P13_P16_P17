@@ -1,0 +1,168 @@
+item_key,item_name,item_display_name,item_category,basket_frequency,item_support,is_rare_item_lt10,is_rare_item_lt5
+1,abrasive cleaner,Abrasive Cleaner,Household & Other,22,0.00147,0,0
+2,artif. sweetener,Artif. Sweetener,Pantry & Frozen,29,0.001938,0,0
+3,baby cosmetics,Baby Cosmetics,Household & Other,3,0.0002,1,1
+4,bags,Bags,Household & Other,4,0.000267,1,1
+5,baking powder,Baking Powder,Pantry & Frozen,121,0.008087,0,0
+6,bathroom cleaner,Bathroom Cleaner,Household & Other,17,0.001136,0,0
+7,beef,Beef,Meat & Deli,508,0.03395,0,0
+8,berries,Berries,Produce,326,0.021787,0,0
+9,beverages,Beverages,Beverages,248,0.016574,0,0
+10,bottled beer,Bottled Beer,Beverages,678,0.045312,0,0
+11,bottled water,Bottled Water,Beverages,908,0.060683,0,0
+12,brandy,Brandy,Beverages,38,0.00254,0,0
+13,brown bread,Brown Bread,Bakery,563,0.037626,0,0
+14,butter,Butter,Dairy & Eggs,527,0.03522,0,0
+15,butter milk,Butter Milk,Dairy & Eggs,263,0.017577,0,0
+16,cake bar,Cake Bar,Snacks & Sweets,92,0.006148,0,0
+17,candles,Candles,Household & Other,66,0.004411,0,0
+18,candy,Candy,Snacks & Sweets,215,0.014369,0,0
+19,canned beer,Canned Beer,Beverages,702,0.046916,0,0
+20,canned fish,Canned Fish,Meat & Deli,115,0.007686,0,0
+21,canned fruit,Canned Fruit,Pantry & Frozen,21,0.001403,0,0
+22,canned vegetables,Canned Vegetables,Pantry & Frozen,82,0.00548,0,0
+23,cat food,Cat Food,Household & Other,177,0.011829,0,0
+24,cereals,Cereals,Pantry & Frozen,42,0.002807,0,0
+25,chewing gum,Chewing Gum,Snacks & Sweets,180,0.01203,0,0
+26,chicken,Chicken,Meat & Deli,417,0.027869,0,0
+27,chocolate,Chocolate,Snacks & Sweets,353,0.023592,0,0
+28,chocolate marshmallow,Chocolate Marshmallow,Snacks & Sweets,60,0.00401,0,0
+29,citrus fruit,Citrus Fruit,Produce,795,0.053131,0,0
+30,cleaner,Cleaner,Household & Other,31,0.002072,0,0
+31,cling film/bags,Cling Film/Bags,Household & Other,74,0.004946,0,0
+32,cocoa drinks,Cocoa Drinks,Beverages,16,0.001069,0,0
+33,coffee,Coffee,Beverages,473,0.031611,0,0
+34,condensed milk,Condensed Milk,Dairy & Eggs,98,0.006549,0,0
+35,cooking chocolate,Cooking Chocolate,Snacks & Sweets,15,0.001002,0,0
+36,cookware,Cookware,Household & Other,17,0.001136,0,0
+37,cream,Cream,Dairy & Eggs,12,0.000802,0,0
+38,cream cheese,Cream Cheese,Dairy & Eggs,354,0.023658,0,0
+39,curd,Curd,Dairy & Eggs,504,0.033683,0,0
+40,curd cheese,Curd Cheese,Dairy & Eggs,46,0.003074,0,0
+41,decalcifier,Decalcifier,Household & Other,9,0.000601,1,0
+42,dental care,Dental Care,Household & Other,33,0.002205,0,0
+43,dessert,Dessert,Snacks & Sweets,353,0.023592,0,0
+44,detergent,Detergent,Household & Other,129,0.008621,0,0
+45,dish cleaner,Dish Cleaner,Household & Other,73,0.004879,0,0
+46,dishes,Dishes,Household & Other,135,0.009022,0,0
+47,dog food,Dog Food,Household & Other,67,0.004478,0,0
+48,domestic eggs,Domestic Eggs,Dairy & Eggs,555,0.037091,0,0
+49,female sanitary products,Female Sanitary Products,Household & Other,40,0.002673,0,0
+50,finished products,Finished Products,Bakery,64,0.004277,0,0
+51,fish,Fish,Meat & Deli,29,0.001938,0,0
+52,flour,Flour,Pantry & Frozen,146,0.009757,0,0
+53,flower (seeds),Flower (Seeds),Household & Other,69,0.004611,0,0
+54,flower soil/fertilizer,Flower Soil/Fertilizer,Household & Other,16,0.001069,0,0
+55,frankfurter,Frankfurter,Meat & Deli,565,0.03776,0,0
+56,frozen chicken,Frozen Chicken,Pantry & Frozen,5,0.000334,1,0
+57,frozen dessert,Frozen Dessert,Pantry & Frozen,92,0.006148,0,0
+58,frozen fish,Frozen Fish,Pantry & Frozen,102,0.006817,0,0
+59,frozen fruits,Frozen Fruits,Pantry & Frozen,11,0.000735,0,0
+60,frozen meals,Frozen Meals,Pantry & Frozen,251,0.016775,0,0
+61,frozen potato products,Frozen Potato Products,Pantry & Frozen,72,0.004812,0,0
+62,frozen vegetables,Frozen Vegetables,Pantry & Frozen,419,0.028002,0,0
+63,fruit/vegetable juice,Fruit/Vegetable Juice,Beverages,509,0.034017,0,0
+64,grapes,Grapes,Produce,216,0.014436,0,0
+65,hair spray,Hair Spray,Household & Other,9,0.000601,1,0
+66,ham,Ham,Meat & Deli,256,0.017109,0,0
+67,hamburger meat,Hamburger Meat,Meat & Deli,327,0.021854,0,0
+68,hard cheese,Hard Cheese,Dairy & Eggs,220,0.014703,0,0
+69,herbs,Herbs,Produce,158,0.010559,0,0
+70,honey,Honey,Pantry & Frozen,13,0.000869,0,0
+71,house keeping products,House Keeping Products,Household & Other,45,0.003007,0,0
+72,hygiene articles,Hygiene Articles,Household & Other,205,0.0137,0,0
+73,ice cream,Ice Cream,Snacks & Sweets,227,0.015171,0,0
+74,instant coffee,Instant Coffee,Beverages,59,0.003943,0,0
+75,instant food products,Instant Food Products,Pantry & Frozen,60,0.00401,0,0
+76,jam,Jam,Pantry & Frozen,34,0.002272,0,0
+77,ketchup,Ketchup,Pantry & Frozen,32,0.002139,0,0
+78,kitchen towels,Kitchen Towels,Household & Other,30,0.002005,0,0
+79,kitchen utensil,Kitchen Utensil,Household & Other,1,6.7e-05,1,1
+80,light bulbs,Light Bulbs,Household & Other,29,0.001938,0,0
+81,liqueur,Liqueur,Beverages,9,0.000601,1,0
+82,liquor,Liquor,Beverages,103,0.006884,0,0
+83,liquor (appetizer),Liquor (Appetizer),Beverages,67,0.004478,0,0
+84,liver loaf,Liver Loaf,Meat & Deli,50,0.003342,0,0
+85,long life bakery product,Long Life Bakery Product,Bakery,268,0.017911,0,0
+86,make up remover,Make Up Remover,Household & Other,5,0.000334,1,0
+87,male cosmetics,Male Cosmetics,Household & Other,37,0.002473,0,0
+88,margarine,Margarine,Dairy & Eggs,482,0.032213,0,0
+89,mayonnaise,Mayonnaise,Pantry & Frozen,75,0.005012,0,0
+90,meat,Meat,Meat & Deli,252,0.016842,0,0
+91,meat spreads,Meat Spreads,Meat & Deli,35,0.002339,0,0
+92,misc. beverages,Misc. Beverages,Beverages,236,0.015772,0,0
+93,mustard,Mustard,Pantry & Frozen,92,0.006148,0,0
+94,napkins,Napkins,Household & Other,331,0.022121,0,0
+95,newspapers,Newspapers,Household & Other,582,0.038896,0,0
+96,nut snack,Nut Snack,Snacks & Sweets,22,0.00147,0,0
+97,nuts/prunes,Nuts/Prunes,Snacks & Sweets,33,0.002205,0,0
+98,oil,Oil,Pantry & Frozen,223,0.014903,0,0
+99,onions,Onions,Produce,303,0.02025,0,0
+100,organic products,Organic Products,Pantry & Frozen,10,0.000668,0,0
+101,organic sausage,Organic Sausage,Meat & Deli,22,0.00147,0,0
+102,other vegetables,Other Vegetables,Produce,1827,0.122101,0,0
+103,packaged fruit/vegetables,Packaged Fruit/Vegetables,Produce,127,0.008488,0,0
+104,pasta,Pasta,Pantry & Frozen,121,0.008087,0,0
+105,pastry,Pastry,Bakery,774,0.051728,0,0
+106,pet care,Pet Care,Household & Other,85,0.005681,0,0
+107,photo/film,Photo/Film,Household & Other,79,0.00528,0,0
+108,pickled vegetables,Pickled Vegetables,Pantry & Frozen,134,0.008955,0,0
+109,pip fruit,Pip Fruit,Produce,734,0.049054,0,0
+110,popcorn,Popcorn,Snacks & Sweets,48,0.003208,0,0
+111,pork,Pork,Meat & Deli,555,0.037091,0,0
+112,pot plants,Pot Plants,Household & Other,117,0.007819,0,0
+113,potato products,Potato Products,Pantry & Frozen,23,0.001537,0,0
+114,preservation products,Preservation Products,Pantry & Frozen,1,6.7e-05,1,1
+115,processed cheese,Processed Cheese,Dairy & Eggs,152,0.010158,0,0
+116,prosecco,Prosecco,Beverages,19,0.00127,0,0
+117,pudding powder,Pudding Powder,Snacks & Sweets,17,0.001136,0,0
+118,ready soups,Ready Soups,Pantry & Frozen,15,0.001002,0,0
+119,red/blush wine,Red/Blush Wine,Beverages,157,0.010493,0,0
+120,rice,Rice,Pantry & Frozen,49,0.003275,0,0
+121,roll products,Roll Products,Bakery,82,0.00548,0,0
+122,rolls/buns,Rolls/Buns,Bakery,1646,0.110005,0,0
+123,root vegetables,Root Vegetables,Produce,1041,0.069572,0,0
+124,rubbing alcohol,Rubbing Alcohol,Household & Other,5,0.000334,1,0
+125,rum,Rum,Beverages,32,0.002139,0,0
+126,salad dressing,Salad Dressing,Pantry & Frozen,6,0.000401,1,0
+127,salt,Salt,Pantry & Frozen,89,0.005948,0,0
+128,salty snack,Salty Snack,Snacks & Sweets,281,0.01878,0,0
+129,sauces,Sauces,Pantry & Frozen,44,0.002941,0,0
+130,sausage,Sausage,Meat & Deli,903,0.060349,0,0
+131,seasonal products,Seasonal Products,Household & Other,106,0.007084,0,0
+132,semi-finished bread,Semi-Finished Bread,Bakery,142,0.00949,0,0
+133,shopping bags,Shopping Bags,Household & Other,712,0.047584,0,0
+134,skin care,Skin Care,Household & Other,20,0.001337,0,0
+135,sliced cheese,Sliced Cheese,Dairy & Eggs,210,0.014035,0,0
+136,snack products,Snack Products,Snacks & Sweets,27,0.001804,0,0
+137,soap,Soap,Household & Other,20,0.001337,0,0
+138,soda,Soda,Beverages,1453,0.097106,0,0
+139,soft cheese,Soft Cheese,Dairy & Eggs,150,0.010025,0,0
+140,softener,Softener,Household & Other,41,0.00274,0,0
+141,soups,Soups,Pantry & Frozen,48,0.003208,0,0
+142,sparkling wine,Sparkling Wine,Beverages,46,0.003074,0,0
+143,specialty bar,Specialty Bar,Snacks & Sweets,209,0.013968,0,0
+144,specialty cheese,Specialty Cheese,Dairy & Eggs,72,0.004812,0,0
+145,specialty chocolate,Specialty Chocolate,Snacks & Sweets,239,0.015973,0,0
+146,specialty fat,Specialty Fat,Pantry & Frozen,29,0.001938,0,0
+147,specialty vegetables,Specialty Vegetables,Produce,11,0.000735,0,0
+148,spices,Spices,Pantry & Frozen,40,0.002673,0,0
+149,spread cheese,Spread Cheese,Dairy & Eggs,100,0.006683,0,0
+150,sugar,Sugar,Pantry & Frozen,265,0.01771,0,0
+151,sweet spreads,Sweet Spreads,Snacks & Sweets,68,0.004545,0,0
+152,syrup,Syrup,Pantry & Frozen,21,0.001403,0,0
+153,tea,Tea,Beverages,27,0.001804,0,0
+154,tidbits,Tidbits,Pantry & Frozen,22,0.00147,0,0
+155,toilet cleaner,Toilet Cleaner,Household & Other,5,0.000334,1,0
+156,tropical fruit,Tropical Fruit,Produce,1014,0.067767,0,0
+157,turkey,Turkey,Meat & Deli,80,0.005347,0,0
+158,uht-milk,Uht-Milk,Dairy & Eggs,320,0.021386,0,0
+159,vinegar,Vinegar,Pantry & Frozen,51,0.003408,0,0
+160,waffles,Waffles,Bakery,277,0.018512,0,0
+161,whipped/sour cream,Whipped/Sour Cream,Dairy & Eggs,654,0.043708,0,0
+162,whisky,Whisky,Beverages,8,0.000535,1,0
+163,white bread,White Bread,Bakery,359,0.023993,0,0
+164,white wine,White Wine,Beverages,175,0.011696,0,0
+165,whole milk,Whole Milk,Dairy & Eggs,2363,0.157923,0,0
+166,yogurt,Yogurt,Dairy & Eggs,1285,0.085879,0,0
+167,zwieback,Zwieback,Bakery,60,0.00401,0,0

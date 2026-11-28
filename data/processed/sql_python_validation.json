@@ -1,0 +1,12 @@
+{
+  "sql_pair_rows": 6260,
+  "python_pair_rows": 6260,
+  "exact_pair_count_matches": 6260,
+  "pair_count_mismatches": 0,
+  "max_support_abs_diff": 0.0,
+  "max_confidence_abs_diff": 1.000000000001e-06,
+  "max_lift_abs_diff": 0.0,
+  "single_item_basket_pairs_generated": 0,
+  "fact_duplicate_basket_item_groups": 0,
+  "validation_status": "PASSED"
+}

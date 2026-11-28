@@ -1,0 +1,11 @@
+pair_key,item_a_key,item_b_key,item_a_name,item_b_name,item_a_category,item_b_category,item_a_baskets,item_b_baskets,pair_basket_count,total_baskets,support_a,support_b,pair_support,confidence_a_to_b,confidence_b_to_a,lift,jaccard,meets_min_pair_count_30,has_rare_item_lt10
+1,102,165,other vegetables,whole milk,Produce,Dairy & Eggs,1827,2363,222,14963,0.122101,0.157923,0.014837,0.121511,0.093948,0.76943,0.055948,1,0
+2,122,165,rolls/buns,whole milk,Bakery,Dairy & Eggs,1646,2363,209,14963,0.110005,0.157923,0.013968,0.126974,0.088447,0.804028,0.055,1,0
+3,138,165,soda,whole milk,Beverages,Dairy & Eggs,1453,2363,174,14963,0.097106,0.157923,0.011629,0.119752,0.073635,0.758296,0.047776,1,0
+4,165,166,whole milk,yogurt,Dairy & Eggs,Dairy & Eggs,2363,1285,167,14963,0.157923,0.085879,0.011161,0.070673,0.129961,0.82294,0.047975,1,0
+5,102,122,other vegetables,rolls/buns,Produce,Bakery,1827,1646,158,14963,0.122101,0.110005,0.010559,0.086481,0.09599,0.786154,0.047662,1,0
+6,102,138,other vegetables,soda,Produce,Beverages,1827,1453,145,14963,0.122101,0.097106,0.009691,0.079365,0.099794,0.817302,0.046252,1,0
+7,130,165,sausage,whole milk,Meat & Deli,Dairy & Eggs,903,2363,134,14963,0.060349,0.157923,0.008955,0.148394,0.056708,0.939663,0.042784,1,0
+8,156,165,tropical fruit,whole milk,Produce,Dairy & Eggs,1014,2363,123,14963,0.067767,0.157923,0.00822,0.121302,0.052052,0.768108,0.0378,1,0
+9,102,166,other vegetables,yogurt,Produce,Dairy & Eggs,1827,1285,121,14963,0.122101,0.085879,0.008087,0.066229,0.094163,0.771192,0.040455,1,0
+10,122,138,rolls/buns,soda,Bakery,Beverages,1646,1453,121,14963,0.110005,0.097106,0.008087,0.073512,0.083276,0.757022,0.040631,1,0

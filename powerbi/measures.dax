@@ -1,0 +1,56 @@
+-- ============================================================================
+-- Market Basket Analysis — Power BI DAX Measures
+-- ============================================================================
+
+Total Baskets =
+DISTINCTCOUNT ( dim_baskets[basket_key] )
+
+Clean Basket Lines =
+COUNTROWS ( fact_basket_lines )
+
+Duplicate Lines Removed =
+SUM ( fact_basket_lines[raw_occurrences] ) - COUNTROWS ( fact_basket_lines )
+
+Avg Items per Basket =
+DIVIDE ( [Clean Basket Lines], [Total Baskets], 0 )
+
+Single-Item Baskets =
+CALCULATE (
+    DISTINCTCOUNT ( dim_baskets[basket_key] ),
+    dim_baskets[is_single_item_basket] = 1
+)
+
+Single-Item Basket % =
+DIVIDE ( [Single-Item Baskets], [Total Baskets], 0 )
+
+Unique Customers =
+DISTINCTCOUNT ( dim_customers[customer_key] )
+
+Repeat Customer % =
+DIVIDE (
+    CALCULATE (
+        DISTINCTCOUNT ( dim_customers[customer_key] ),
+        dim_customers[total_baskets] >= 2
+    ),
+    [Unique Customers],
+    0
+)
+
+Item Support % =
+DIVIDE (
+    DISTINCTCOUNT ( fact_basket_lines[basket_key] ),
+    CALCULATE ( DISTINCTCOUNT ( dim_baskets[basket_key] ), ALL ( dim_items ) ),
+    0
+)
+
+Selected Pair Count =
+SUM ( item_pair_rules_all[pair_basket_count] )
+
+Selected Pair Support =
+AVERAGE ( item_pair_rules_all[pair_support] )
+
+Selected Pair Confidence A->B =
+AVERAGE ( item_pair_rules_all[confidence_a_to_b] )
+
+Selected Pair Lift =
+AVERAGE ( item_pair_rules_all[lift] )
