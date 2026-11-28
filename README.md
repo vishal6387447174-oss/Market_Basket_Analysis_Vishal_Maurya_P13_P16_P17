@@ -89,6 +89,5 @@ Market_Basket_Analysis_Vishal_Maurya_P13_P16_P17/
 
 ## 8. GitHub Repository & Demo Link
 - **GitHub Repository:** https://github.com/vishal6387447174-oss/Market_Basket_Analysis_Vishal_Maurya_P13_P16_P17.git
-- **Demo Video Link:** `[Add your recorded walkthrough link here]`
 
 
