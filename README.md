@@ -87,7 +87,7 @@ Market_Basket_Analysis_Vishal_Maurya_P13_P16_P17/
 ## 7. AI Usage
 - AI assistance was used to structure the modular Python ETL/validation scripts, draft Oracle SQL star-schema DDL/views and Power BI DAX measures, generate documentation/diagrams, and verify consistency between SQL and Python outputs. Every reported metric was directly computed and verified from executed script outputs on `data/raw/Groceries_dataset.csv`.
 
-## 8. GitHub Repository & Demo Link
+## 8. GitHub Repository
 - **GitHub Repository:** https://github.com/vishal6387447174-oss/Market_Basket_Analysis_Vishal_Maurya_P13_P16_P17.git
 
 
